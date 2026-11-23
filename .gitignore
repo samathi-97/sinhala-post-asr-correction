@@ -1,0 +1,6 @@
+data/
+*.zip
+*.flac
+*.wav
+__pycache__/
+.ipynb_checkpoints/
